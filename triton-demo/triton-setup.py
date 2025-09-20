@@ -1,8 +1,5 @@
 from ultralytics import YOLO
 from pathlib import Path
-import contextlib
-import subprocess
-import time
 
 from tritonclient.http import InferenceServerClient
 
@@ -71,5 +68,4 @@ optimization {
   }
 }
 """
-# sudo docker run -d --rm -v tmp/triton_repo:/models -p 8000:8000 nvcr.io/nvidia/tritonserver:24.09-py3 tritonserver --model-repository=/models"
-        
+# docker run -d --rm -v "$PWD/tmp/triton_repo:/models" -p 8000:8000 nvcr.io/nvidia/tritonserver:24.09-py3 tritonserver --model-repository=/models      

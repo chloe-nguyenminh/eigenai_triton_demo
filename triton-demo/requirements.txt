@@ -1,0 +1,4 @@
+ultralytics
+tritonclient[all]
+numpy
+matplotlib
